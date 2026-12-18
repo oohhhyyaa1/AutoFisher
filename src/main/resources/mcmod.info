@@ -1,15 +1,11 @@
 [
   {
-    "modid": "autofish",
-    "name": "Auto Fish",
-    "description": "Advanced auto-fishing mod",
+    "modid": "autofisher",
+    "name": "AutoFisher",
+    "description": "Client-side auto fishing: splash-sound bite detection, auto recast, rod saver, HUD.",
     "version": "${version}",
     "mcversion": "${mcversion}",
-    "url": "",
     "authorList": ["Buhahaha"],
-    "credits": "",
-    "logoFile": "",
-    "screenshots": [],
-    "dependencies": []
+    "url": "https://github.com/oohhhyyaa1/auto-fisher-1.8.9"
   }
 ]

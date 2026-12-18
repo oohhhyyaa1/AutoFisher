@@ -1,42 +1,11 @@
-# eclipse
-bin
-*.launch
-.settings
-.metadata
+.gradle/
+build/
+run/
+dist/
+.idea/
+*.iml
 .classpath
 .project
-eclipse
-
-# idea
-out
-*.ipr
-*.iws
-*.iml
-.idea
-
-# gradle / forgegradle
-build
-.gradle
-run
-logs
-crash-reports
-
-# local JDK bundle (install locally; do not commit)
-tools/jdk8/
-
-# compiled / packaging artifacts outside build/
-*.class
-*.jar
-!gradle/wrapper/gradle-wrapper.jar
-!libs/**/*.jar
-
-# logs
-*.log
-
-# vscode (optional local editor settings)
-.vscode/
-
-# os junk
-.DS_Store
-Thumbs.db
-Desktop.ini
+.settings/
+bin/
+out/

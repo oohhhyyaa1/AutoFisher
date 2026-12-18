@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autofisher",
+  "version": "${version}",
+  "name": "AutoFisher",
+  "description": "Client-side auto fishing: splash-sound bite detection, auto recast, rod saver, HUD.",
+  "authors": ["Buhahaha"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.autofisher.fabric.AutoFisherClient"] },
+  "mixins": ["autofisher.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
